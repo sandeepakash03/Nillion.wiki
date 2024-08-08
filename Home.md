@@ -1,6 +1,7 @@
 # Nillion
 ## API Reference
 ### Project Initialization
+Syntax:<br>
 `!nada init <project-name>`<br>
 Initializes a new project with the given name using Nada-AI and the Nillion Network<br>
 Parameters:<br>
